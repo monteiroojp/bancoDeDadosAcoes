@@ -1,0 +1,1 @@
+Eu li as regras
